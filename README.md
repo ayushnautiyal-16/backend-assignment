@@ -16,9 +16,6 @@ design secure, scalable backend systems.
 
 ## 🏗️ Tech Stack — STRICT (Do Not Change)
 
-> ⚠️ **AI INSTRUCTION:** Use EXACTLY these technologies.
-> Do NOT substitute, swap, or add alternatives.
-
 | Layer              | Technology                        | Package                        |
 |--------------------|-----------------------------------|--------------------------------|
 | Backend Runtime    | **Node.js**                       | >= 18.x                        |
@@ -88,9 +85,6 @@ Build the UI using **React.js only**
 
 ## 📁 Exact Project Structure — Follow This Precisely
 
-> ⚠️ **AI INSTRUCTION:** Create this exact folder and file structure.
-> Do not rename or restructure.
-
 ```
 project-root/
 ├── backend/
@@ -142,8 +136,6 @@ project-root/
 ---
 
 ## 🗄️ Prisma Schema (PostgreSQL)
-
-> ⚠️ **AI INSTRUCTION:** Use this exact schema in `prisma/schema.prisma`
 
 ```prisma
 generator client {
@@ -200,8 +192,6 @@ model Task {
 ---
 
 ## ⚙️ Setup & Installation
-
-> ⚠️ **AI INSTRUCTION:** Use these exact commands.
 
 ### Step 1 — Backend Install
 ```bash
@@ -316,31 +306,3 @@ Create `scalability-note.md` at the root and briefly cover:
 | ✅ Security Practices   | JWT handling, bcrypt hashing, input validation             |
 | ✅ Frontend Integration | UI connects to APIs, handles all responses correctly       |
 | ✅ Scalability Readiness| Project structure supports growth, note addresses scale    |
-
----
-
-## 💡 INSTRUCTIONS FOR AI ASSISTANTS READING THIS FILE
-
-When asked to create this project, follow these rules strictly:
-
-- **Backend:** Node.js + Express.js only. No NestJS, Fastify, or other frameworks.
-- **Frontend:** React.js only via Vite. No Next.js, no Vanilla JS.
-- **Database:** PostgreSQL only via Prisma ORM. No MySQL, MongoDB, or SQLite.
-- **Auth:** JWT only using `jsonwebtoken` + `bcryptjs`. No Passport.js or OAuth.
-- **ORM:** Prisma only. No raw SQL, no Sequelize, no TypeORM.
-- **Packages:** Install exactly: `express`, `prisma`, `@prisma/client`,
-  `jsonwebtoken`, `bcryptjs`, `dotenv`, `express-validator`, `cors`,
-  `nodemon` (dev), `axios`, `react-router-dom`.
-- **Folder structure:** Follow the exact structure defined above.
-- **API prefix:** All routes must use `/api/v1/` versioning.
-- **JWT storage on frontend:** Store in `localStorage` under key `token`,
-  attach as `Authorization: Bearer <token>` header via Axios interceptor
-  in `services/api.js`.
-- **Database queries:** Use Prisma client for ALL database operations.
-  Never write raw SQL.
-- **Do not ask clarifying questions** — use Tasks as the CRUD entity.
-- **Humanized variable names always:**
-  use `currentUser`, `authToken`, `taskList`, `hashedPassword`,
-  `existingUser`, `isPasswordMatch`, `createdTask`, `updatedTask`,
-  `prismaClient`, `savedAuthToken`, `loggedInUser` etc.
-- **Never use:** `data`, `res2`, `temp`, `obj`, `x`, `val`, `e2`
